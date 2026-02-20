@@ -1,11 +1,11 @@
-import React from 'react'
+import React from "react";
 import { ArrowUpRight } from "lucide-react";
 const Arrow = () => {
   return (
-    <div className="text-8xl">
-      <ArrowUpRight size={81} />
+    <div className="text-5xl md:text-7xl lg:text-8xl">
+      <ArrowUpRight size={64} />
     </div>
   );
-}
+};
 
-export default Arrow
+export default Arrow;

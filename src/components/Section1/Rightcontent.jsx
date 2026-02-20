@@ -6,7 +6,7 @@ const Rightcontent = (props) => {
   return (
     <div
       id="right"
-      className="p-4 flex flex-nowrap overflow-x-auto rounded-4xl gap-10 h-full w-2/3">
+      className="mt-6 md:mt-0 p-3 sm:p-4 flex flex-nowrap overflow-x-auto rounded-4xl gap-4 sm:gap-6 lg:gap-10 w-full md:w-2/3 h-[260px] sm:h-[320px] md:h-full">
       {props.users.map(function (elem, idx) {
         return (
           <RightCard
